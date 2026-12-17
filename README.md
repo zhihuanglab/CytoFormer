@@ -156,6 +156,25 @@ active-learning experiments in the paper.
 
 ---
 
+## Training slides
+
+[`training_slides.csv`](training/training_slides.csv)
+
+**About the list**
+
+`public_id` is the 10x Genomics dataset name or the HEST-1k ID.
+
+**How we split training and test data**
+
+- **Breast and lung:** split by slide. Training slides are marked `whole slide`.
+- **The other 14 organs:** split by region within each slide, because most have only a few slides.
+  Each slide was divided into 16 spatial blocks, and about 20% of the cells were held out (using a
+  KD-tree for the split). These slides are marked `part of slide`.
+
+If you plan to evaluate the model, please exclude all slides on this list.
+
+---
+
 ## Layout
 
 ```
