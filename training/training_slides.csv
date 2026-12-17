@@ -1,0 +1,67 @@
+organ,source,public_id,used_for_training
+bone,10x Genomics,Xenium_V1_hBone_nondiseased_section,part of slide
+bone_marrow,10x Genomics,Xenium_V1_hBoneMarrow_nondiseased_section,part of slide
+brain,10x Genomics,Xenium_V1_Human_Brain_GBM_FFPE,part of slide
+breast,10x Genomics,Xenium_Prime_Breast_Cancer_FFPE,whole slide
+breast,10x Genomics,Xenium_V1_FFPE_Human_Breast_ILC_With_Addon,whole slide
+breast,10x Genomics,Xenium_V1_FFPE_Human_Breast_IDC,whole slide
+breast,10x Genomics,Xenium_V1_FFPE_Human_Breast_IDC_Big_1,whole slide
+breast,10x Genomics,Xenium_V1_FFPE_Human_Breast_IDC_Big_2,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S1_Mid,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S2_Bot,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S2_Mid,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S2_Top,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S3_Bot,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S3_Top,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S4_Bot,whole slide
+breast,10x Genomics,Human_Breast_Biomarkers_S4_Mid,whole slide
+breast,HEST-1k,NCBI783,whole slide
+breast,10x Genomics,Xenium_V1_FFPE_Human_Breast_IDC_With_Addon,whole slide
+cervix,10x Genomics,Xenium_Prime_Cervical_Cancer_FFPE,part of slide
+colon,10x Genomics,Xenium_V1_Human_Colorectal_Cancer_Addon_FFPE,part of slide
+colon,10x Genomics,Xenium_V1_hColon_Cancer_Add_on_FFPE,part of slide
+colon,10x Genomics,Xenium_V1_hColon_Non_diseased_Base_FFPE,part of slide
+heart,10x Genomics,Xenium_V1_hHeart_nondiseased_section_FFPE,part of slide
+kidney,10x Genomics,Xenium_V1_hKidney_cancer_section,part of slide
+kidney,10x Genomics,Xenium_V1_hKidney_nondiseased_section,part of slide
+kidney,10x Genomics,Xenium_V1_Human_Kidney_FFPE_Protein_updated,part of slide
+liver,10x Genomics,Xenium_V1_hLiver_cancer_section_FFPE,part of slide
+liver,10x Genomics,Xenium_V1_hLiver_nondiseased_section_FFPE,part of slide
+lung,10x Genomics,Xenium_V1_Human_Lung_Cancer_FFPE,whole slide
+lung,10x Genomics,Xenium_V1_Human_Lung_Cancer_Addon_FFPE,whole slide
+lung,HEST-1k,NCBI856,whole slide
+lung,HEST-1k,NCBI857,whole slide
+lung,HEST-1k,NCBI859,whole slide
+lung,HEST-1k,NCBI860,whole slide
+lung,HEST-1k,NCBI861,whole slide
+lung,HEST-1k,NCBI864,whole slide
+lung,HEST-1k,NCBI866,whole slide
+lung,HEST-1k,NCBI867,whole slide
+lung,HEST-1k,NCBI870,whole slide
+lung,HEST-1k,NCBI873,whole slide
+lung,HEST-1k,NCBI875,whole slide
+lung,HEST-1k,NCBI880,whole slide
+lung,HEST-1k,NCBI882,whole slide
+lung,HEST-1k,NCBI883,whole slide
+lung,HEST-1k,NCBI884,whole slide
+lung,HEST-1k,NCBI885,whole slide
+lung,HEST-1k,NCBI886,whole slide
+lung,HEST-1k,NCBI888,whole slide
+lung,10x Genomics,Xenium_Prime_Human_Lung_Cancer_FFPE,whole slide
+lymph_node,10x Genomics,Xenium_V1_hBoneMarrow_acute_lymphoid_leukemia_section,part of slide
+lymph_node,10x Genomics,Xenium_Prime_Human_Lymph_Node_Reactive_FFPE,part of slide
+lymph_node,10x Genomics,Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE,part of slide
+ovary,10x Genomics,Xenium_V1_Human_Ovarian_Cancer_Addon_FFPE,part of slide
+ovary,10x Genomics,Xenium_Prime_Human_Ovary_FF,part of slide
+ovary,10x Genomics,Xenium_Prime_Ovarian_Cancer_FFPE_XRrun,part of slide
+ovary,10x Genomics,Xenium_V1_Human_Ovary_Cancer_FF,part of slide
+pancreas,10x Genomics,Xenium_V1_Human_Ductal_Adenocarcinoma_FFPE,part of slide
+pancreas,10x Genomics,Xenium_V1_human_Pancreas_FFPE,part of slide
+pancreas,10x Genomics,Xenium_V1_hPancreas_Cancer_Add_on_FFPE,part of slide
+prostate,10x Genomics,Xenium_Prime_Human_Prostate_FFPE,part of slide
+skin,10x Genomics,Xenium_V1_hSkin_Melanoma_Base_FFPE,part of slide
+skin,10x Genomics,Xenium_V1_hSkin_nondiseased_section_1_FFPE,part of slide
+skin,10x Genomics,Xenium_V1_hSkin_nondiseased_section_2_FFPE,part of slide
+skin,10x Genomics,Xenium_Prime_Human_Skin_FFPE,part of slide
+skin,10x Genomics,Xeniumranger_V1_hSkin_Melanoma_Add_on_FFPE,part of slide
+tonsil,10x Genomics,Xenium_V1_hTonsil_reactive_follicular_hyperplasia_section_FFPE,part of slide
